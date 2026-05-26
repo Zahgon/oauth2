@@ -3,7 +3,6 @@ package server
 import (
 	"context"
 	"net/http"
-	"strings"
 	"time"
 
 	"github.com/go-oauth2/oauth2/v4"
@@ -62,60 +61,32 @@ type (
 
 // ClientFormHandler get client data from form
 func ClientFormHandler(r *http.Request) (string, string, error) {
-	clientID := r.Form.Get("client_id")
-	if clientID == "" {
-		return "", "", errors.ErrInvalidClient
-	}
-	clientSecret := r.Form.Get("client_secret")
-	return clientID, clientSecret, nil
+	_ = "STUB: not implemented"
+	return "", "", nil
 }
 
 // ClientBasicHandler get client data from basic authorization
 func ClientBasicHandler(r *http.Request) (string, string, error) {
-	username, password, ok := r.BasicAuth()
-	if !ok {
-		return "", "", errors.ErrInvalidClient
-	}
-	return username, password, nil
+	_ = "STUB: not implemented"
+	return "", "", nil
 }
 
 func RefreshTokenFormResolveHandler(r *http.Request) (string, error) {
-	rt := r.FormValue("refresh_token")
-	if rt == "" {
-		return "", errors.ErrInvalidRequest
-	}
-
-	return rt, nil
+	_ = "STUB: not implemented"
+	return "", nil
 }
 
 func RefreshTokenCookieResolveHandler(r *http.Request) (string, error) {
-	c, err := r.Cookie("refresh_token")
-	if err != nil {
-		return "", errors.ErrInvalidRequest
-	}
-
-	return c.Value, nil
+	_ = "STUB: not implemented"
+	return "", nil
 }
 
 func AccessTokenDefaultResolveHandler(r *http.Request) (string, bool) {
-	token := ""
-	auth := r.Header.Get("Authorization")
-	prefix := "Bearer "
-
-	if auth != "" && strings.HasPrefix(auth, prefix) {
-		token = auth[len(prefix):]
-	} else {
-		token = r.FormValue("access_token")
-	}
-
-	return token, token != ""
+	_ = "STUB: not implemented"
+	return "", false
 }
 
 func AccessTokenCookieResolveHandler(r *http.Request) (string, bool) {
-	c, err := r.Cookie("access_token")
-	if err != nil {
-		return "", false
-	}
-
-	return c.Value, true
+	_ = "STUB: not implemented"
+	return "", false
 }

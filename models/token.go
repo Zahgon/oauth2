@@ -8,9 +8,7 @@ import (
 )
 
 // NewToken create to token model instance
-func NewToken() *Token {
-	return &Token{Extension: make(url.Values)}
-}
+func NewToken() *Token { _ = "STUB: not implemented"; return nil }
 
 // Token token model
 type Token struct {
@@ -34,165 +32,181 @@ type Token struct {
 
 // New create to token model instance
 func (t *Token) New() oauth2.TokenInfo {
-	return NewToken()
+	_ = "STUB: not implemented"
+
+	// GetClientID the client id
+	return *new(oauth2.TokenInfo)
 }
 
-// GetClientID the client id
 func (t *Token) GetClientID() string {
-	return t.ClientID
+	_ = "STUB: not implemented"
+
+	// SetClientID the client id
+	return ""
 }
 
-// SetClientID the client id
-func (t *Token) SetClientID(clientID string) {
-	t.ClientID = clientID
-}
+func (t *Token) SetClientID(clientID string) { _ = "STUB: not implemented"; return }
 
 // GetUserID the user id
 func (t *Token) GetUserID() string {
-	return t.UserID
+	_ = "STUB: not implemented"
+
+	// SetUserID the user id
+	return ""
 }
 
-// SetUserID the user id
 func (t *Token) SetUserID(userID string) {
-	t.UserID = userID
+	_ = "STUB: not implemented"
+
+	// GetRedirectURI redirect URI
+	return
 }
 
-// GetRedirectURI redirect URI
-func (t *Token) GetRedirectURI() string {
-	return t.RedirectURI
-}
+func (t *Token) GetRedirectURI() string { _ = "STUB: not implemented"; return "" }
 
 // SetRedirectURI redirect URI
-func (t *Token) SetRedirectURI(redirectURI string) {
-	t.RedirectURI = redirectURI
-}
+func (t *Token) SetRedirectURI(redirectURI string) { _ = "STUB: not implemented"; return }
 
 // GetScope get scope of authorization
 func (t *Token) GetScope() string {
-	return t.Scope
+	_ = "STUB: not implemented"
+
+	// SetScope get scope of authorization
+	return ""
 }
 
-// SetScope get scope of authorization
 func (t *Token) SetScope(scope string) {
-	t.Scope = scope
+	_ = "STUB: not implemented"
+
+	// GetCode authorization code
+	return
 }
 
-// GetCode authorization code
 func (t *Token) GetCode() string {
-	return t.Code
+	_ = "STUB: not implemented"
+
+	// SetCode authorization code
+	return ""
 }
 
-// SetCode authorization code
 func (t *Token) SetCode(code string) {
-	t.Code = code
+	_ = "STUB: not implemented"
+
+	// GetCodeCreateAt create Time
+	return
 }
 
-// GetCodeCreateAt create Time
 func (t *Token) GetCodeCreateAt() time.Time {
-	return t.CodeCreateAt
+	_ = "STUB: not implemented"
+	return *
+
+	// SetCodeCreateAt create Time
+	new(time.Time)
 }
 
-// SetCodeCreateAt create Time
-func (t *Token) SetCodeCreateAt(createAt time.Time) {
-	t.CodeCreateAt = createAt
-}
+func (t *Token) SetCodeCreateAt(createAt time.Time) { _ = "STUB: not implemented"; return }
 
 // GetCodeExpiresIn the lifetime in seconds of the authorization code
 func (t *Token) GetCodeExpiresIn() time.Duration {
-	return t.CodeExpiresIn
+	_ = "STUB: not implemented"
+	return *
+
+	// SetCodeExpiresIn the lifetime in seconds of the authorization code
+	new(time.Duration)
 }
 
-// SetCodeExpiresIn the lifetime in seconds of the authorization code
-func (t *Token) SetCodeExpiresIn(exp time.Duration) {
-	t.CodeExpiresIn = exp
-}
+func (t *Token) SetCodeExpiresIn(exp time.Duration) { _ = "STUB: not implemented"; return }
 
 // GetCodeChallenge challenge code
-func (t *Token) GetCodeChallenge() string {
-	return t.CodeChallenge
-}
+func (t *Token) GetCodeChallenge() string { _ = "STUB: not implemented"; return "" }
 
 // SetCodeChallenge challenge code
-func (t *Token) SetCodeChallenge(code string) {
-	t.CodeChallenge = code
-}
+func (t *Token) SetCodeChallenge(code string) { _ = "STUB: not implemented"; return }
 
 // GetCodeChallengeMethod challenge method
 func (t *Token) GetCodeChallengeMethod() oauth2.CodeChallengeMethod {
-	return oauth2.CodeChallengeMethod(t.CodeChallengeMethod)
+	_ = "STUB: not implemented"
+	return *new(oauth2.CodeChallengeMethod)
 }
 
 // SetCodeChallengeMethod challenge method
 func (t *Token) SetCodeChallengeMethod(method oauth2.CodeChallengeMethod) {
-	t.CodeChallengeMethod = string(method)
+	_ = "STUB: not implemented"
+	return
 }
 
 // GetAccess access Token
 func (t *Token) GetAccess() string {
-	return t.Access
+	_ = "STUB: not implemented"
+
+	// SetAccess access Token
+	return ""
 }
 
-// SetAccess access Token
 func (t *Token) SetAccess(access string) {
-	t.Access = access
+	_ = "STUB: not implemented"
+
+	// GetAccessCreateAt create Time
+	return
 }
 
-// GetAccessCreateAt create Time
 func (t *Token) GetAccessCreateAt() time.Time {
-	return t.AccessCreateAt
+	_ = "STUB: not implemented"
+	return *
+
+	// SetAccessCreateAt create Time
+	new(time.Time)
 }
 
-// SetAccessCreateAt create Time
-func (t *Token) SetAccessCreateAt(createAt time.Time) {
-	t.AccessCreateAt = createAt
-}
+func (t *Token) SetAccessCreateAt(createAt time.Time) { _ = "STUB: not implemented"; return }
 
 // GetAccessExpiresIn the lifetime in seconds of the access token
 func (t *Token) GetAccessExpiresIn() time.Duration {
-	return t.AccessExpiresIn
+	_ = "STUB: not implemented"
+	return *
+
+	// SetAccessExpiresIn the lifetime in seconds of the access token
+	new(time.Duration)
 }
 
-// SetAccessExpiresIn the lifetime in seconds of the access token
-func (t *Token) SetAccessExpiresIn(exp time.Duration) {
-	t.AccessExpiresIn = exp
-}
+func (t *Token) SetAccessExpiresIn(exp time.Duration) { _ = "STUB: not implemented"; return }
 
 // GetRefresh refresh Token
 func (t *Token) GetRefresh() string {
-	return t.Refresh
+	_ = "STUB: not implemented"
+
+	// SetRefresh refresh Token
+	return ""
 }
 
-// SetRefresh refresh Token
-func (t *Token) SetRefresh(refresh string) {
-	t.Refresh = refresh
-}
+func (t *Token) SetRefresh(refresh string) { _ = "STUB: not implemented"; return }
 
 // GetRefreshCreateAt create Time
 func (t *Token) GetRefreshCreateAt() time.Time {
-	return t.RefreshCreateAt
+	_ = "STUB: not implemented"
+	return *
+
+	// SetRefreshCreateAt create Time
+	new(time.Time)
 }
 
-// SetRefreshCreateAt create Time
-func (t *Token) SetRefreshCreateAt(createAt time.Time) {
-	t.RefreshCreateAt = createAt
-}
+func (t *Token) SetRefreshCreateAt(createAt time.Time) { _ = "STUB: not implemented"; return }
 
 // GetRefreshExpiresIn the lifetime in seconds of the refresh token
 func (t *Token) GetRefreshExpiresIn() time.Duration {
-	return t.RefreshExpiresIn
+	_ = "STUB: not implemented"
+	return *new(time.Duration)
 }
 
 // SetRefreshExpiresIn the lifetime in seconds of the refresh token
-func (t *Token) SetRefreshExpiresIn(exp time.Duration) {
-	t.RefreshExpiresIn = exp
-}
+func (t *Token) SetRefreshExpiresIn(exp time.Duration) { _ = "STUB: not implemented"; return }
 
 // GetExtension extension of token
 func (t *Token) GetExtension() url.Values {
-	return t.Extension
+	_ = "STUB: not implemented"
+
+	// SetExtension set extension of token
+	return *new(url.Values)
 }
 
-// SetExtension set extension of token
-func (t *Token) SetExtension(e url.Values) {
-	t.Extension = e
-}
+func (t *Token) SetExtension(e url.Values) { _ = "STUB: not implemented"; return }

@@ -2,10 +2,6 @@ package manage
 
 import (
 	"github.com/go-oauth2/oauth2/v4"
-	"net/url"
-	"strings"
-
-	"github.com/go-oauth2/oauth2/v4/errors"
 )
 
 type (
@@ -16,17 +12,6 @@ type (
 
 // DefaultValidateURI validates that redirectURI is contained in baseURI
 func DefaultValidateURI(baseURI string, redirectURI string) error {
-	base, err := url.Parse(baseURI)
-	if err != nil {
-		return err
-	}
-
-	redirect, err := url.Parse(redirectURI)
-	if err != nil {
-		return err
-	}
-	if !strings.HasSuffix(redirect.Host, base.Host) {
-		return errors.ErrInvalidRedirectURI
-	}
+	_ = "STUB: not implemented"
 	return nil
 }

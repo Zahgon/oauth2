@@ -2,18 +2,13 @@ package store
 
 import (
 	"context"
-	"errors"
 	"sync"
 
 	"github.com/go-oauth2/oauth2/v4"
 )
 
 // NewClientStore create client store
-func NewClientStore() *ClientStore {
-	return &ClientStore{
-		data: make(map[string]oauth2.ClientInfo),
-	}
-}
+func NewClientStore() *ClientStore { _ = "STUB: not implemented"; return nil }
 
 // ClientStore client information store
 type ClientStore struct {
@@ -23,20 +18,12 @@ type ClientStore struct {
 
 // GetByID according to the ID for the client information
 func (cs *ClientStore) GetByID(ctx context.Context, id string) (oauth2.ClientInfo, error) {
-	cs.RLock()
-	defer cs.RUnlock()
-
-	if c, ok := cs.data[id]; ok {
-		return c, nil
-	}
-	return nil, errors.New("not found")
+	_ = "STUB: not implemented"
+	return *new(oauth2.ClientInfo), nil
 }
 
 // Set set client information
 func (cs *ClientStore) Set(id string, cli oauth2.ClientInfo) (err error) {
-	cs.Lock()
-	defer cs.Unlock()
-
-	cs.data[id] = cli
-	return
+	_ = "STUB: not implemented"
+	return nil
 }

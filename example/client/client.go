@@ -2,8 +2,6 @@ package main
 
 import (
 	"context"
-	"crypto/sha256"
-	"encoding/base64"
 	"encoding/json"
 	"fmt"
 	"io"
@@ -135,7 +133,4 @@ func main() {
 	log.Fatal(http.ListenAndServe(":9094", nil))
 }
 
-func genCodeChallengeS256(s string) string {
-	s256 := sha256.Sum256([]byte(s))
-	return base64.URLEncoding.EncodeToString(s256[:])
-}
+func genCodeChallengeS256(s string) string { _ = "STUB: not implemented"; return "" }

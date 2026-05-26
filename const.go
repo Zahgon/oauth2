@@ -1,11 +1,5 @@
 package oauth2
 
-import (
-	"crypto/sha256"
-	"encoding/base64"
-	"strings"
-)
-
 // ResponseType the type of authorization request
 type ResponseType string
 
@@ -16,10 +10,12 @@ const (
 )
 
 func (rt ResponseType) String() string {
-	return string(rt)
+	_ = "STUB: not implemented"
+
+	// GrantType authorization model
+	return ""
 }
 
-// GrantType authorization model
 type GrantType string
 
 // define authorization model
@@ -31,15 +27,7 @@ const (
 	Implicit            GrantType = "__implicit"
 )
 
-func (gt GrantType) String() string {
-	if gt == AuthorizationCode ||
-		gt == PasswordCredentials ||
-		gt == ClientCredentials ||
-		gt == Refreshing {
-		return string(gt)
-	}
-	return ""
-}
+func (gt GrantType) String() string { _ = "STUB: not implemented"; return "" }
 
 // CodeChallengeMethod PCKE method
 type CodeChallengeMethod string
@@ -51,26 +39,12 @@ const (
 	CodeChallengeS256 CodeChallengeMethod = "S256"
 )
 
-func (ccm CodeChallengeMethod) String() string {
-	if ccm == CodeChallengePlain ||
-		ccm == CodeChallengeS256 {
-		return string(ccm)
-	}
-	return ""
-}
+func (ccm CodeChallengeMethod) String() string { _ = "STUB: not implemented"; return "" }
 
 // Validate code challenge
 func (ccm CodeChallengeMethod) Validate(cc, ver string) bool {
-	switch ccm {
-	case CodeChallengePlain:
-		return cc == ver
-	case CodeChallengeS256:
-		s256 := sha256.Sum256([]byte(ver))
-		// trim padding
-		a := strings.TrimRight(base64.URLEncoding.EncodeToString(s256[:]), "=")
-		b := strings.TrimRight(cc, "=")
-		return a == b
-	default:
-		return false
-	}
+	_ = "STUB: not implemented"
+	return false
 }
+
+// trim padding

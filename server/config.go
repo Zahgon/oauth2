@@ -18,22 +18,7 @@ type Config struct {
 }
 
 // NewConfig create to configuration instance
-func NewConfig() *Config {
-	return &Config{
-		TokenType:            "Bearer",
-		AllowedResponseTypes: []oauth2.ResponseType{oauth2.Code, oauth2.Token},
-		AllowedGrantTypes: []oauth2.GrantType{
-			oauth2.AuthorizationCode,
-			oauth2.PasswordCredentials,
-			oauth2.ClientCredentials,
-			oauth2.Refreshing,
-		},
-		AllowedCodeChallengeMethods: []oauth2.CodeChallengeMethod{
-			oauth2.CodeChallengePlain,
-			oauth2.CodeChallengeS256,
-		},
-	}
-}
+func NewConfig() *Config { _ = "STUB: not implemented"; return nil }
 
 // AuthorizeRequest authorization request
 type AuthorizeRequest struct {

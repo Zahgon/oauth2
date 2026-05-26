@@ -16,21 +16,11 @@ type Response struct {
 }
 
 // NewResponse create the response pointer
-func NewResponse(err error, statusCode int) *Response {
-	return &Response{
-		Error:      err,
-		StatusCode: statusCode,
-	}
-}
+func NewResponse(err error, statusCode int) *Response { _ = "STUB: not implemented"; return nil }
 
 // SetHeader sets the header entries associated with key to
 // the single element value.
-func (r *Response) SetHeader(key, value string) {
-	if r.Header == nil {
-		r.Header = make(http.Header)
-	}
-	r.Header.Set(key, value)
-}
+func (r *Response) SetHeader(key, value string) { _ = "STUB: not implemented"; return }
 
 // https://tools.ietf.org/html/rfc6749#section-5.2
 var (

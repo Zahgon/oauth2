@@ -11,25 +11,31 @@ type Client struct {
 
 // GetID client id
 func (c *Client) GetID() string {
-	return c.ID
+	_ = "STUB: not implemented"
+
+	// GetSecret client secret
+	return ""
 }
 
-// GetSecret client secret
 func (c *Client) GetSecret() string {
-	return c.Secret
+	_ = "STUB: not implemented"
+
+	// GetDomain client domain
+	return ""
 }
 
-// GetDomain client domain
 func (c *Client) GetDomain() string {
-	return c.Domain
+	_ = "STUB: not implemented"
+
+	// IsPublic public
+	return ""
 }
 
-// IsPublic public
 func (c *Client) IsPublic() bool {
-	return c.Public
+	_ = "STUB: not implemented"
+
+	// GetUserID user id
+	return false
 }
 
-// GetUserID user id
-func (c *Client) GetUserID() string {
-	return c.UserID
-}
+func (c *Client) GetUserID() string { _ = "STUB: not implemented"; return "" }
